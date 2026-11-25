@@ -1,0 +1,5 @@
+[project]
+name = "backpanel"
+board = "backpanel.kicad_pcb"
+sources = ["src/*.v"]
+libraries = ["lib/*.v"]

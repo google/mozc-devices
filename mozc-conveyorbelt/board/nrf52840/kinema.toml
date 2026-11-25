@@ -1,0 +1,5 @@
+[project]
+name = "nrf52840"
+board = "nrf52840.kicad_pcb"
+sources = ["src/*.v"]
+libraries = ["lib/*.v"]

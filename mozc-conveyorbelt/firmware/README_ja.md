@@ -1,80 +1,39 @@
 # ファームウェア開発ガイド
 
-キーボードの組み立て全体については[ビルドガイド](../buildguide_ja.md)を参照してください。
+キーボードの組み立て全体については[ビルドガイド](../buildguide_ja.md)、基板については[基板組立ガイド](../board/README_ja.md)を参照してください。
 
-## ファイル一覧
+本ディレクトリには、Gboard くるくる バージョンの開発過程で使用・検証した複数のマイコン向けファームウェアを収めています。開発当初は WCH CH559
+での実装を進めましたが基板・実装サイズの制約から断念し、続いて Seeed Studio XIAO ESP32C3
+でも検証を行いましたが消費電力の課題により採用を見送りました。最終的に、小型かつ超低消費電力でコイン電池駆動に対応できる **Seeed Studio XIAO
+nRF52840（XIAO BLE）** 向けファームウェアを採用版としています。
 
--   `prebuilt/` : 事前にビルドしたファームウェア
--   `keymap.h` : キーマップ定義
--   `main.c` : メインチップ用のソースファイル
--   `makefile` : ビルド設定
--   `switches.h` / `switches.c` : キースイッチおよびシフトレジスタ制御用ソースファイル
--   `chlib/` : 共通ライブラリ（ビルド時に自動取得）
+## ビルド済みファームウェア (`prebuilt/`)
 
-## 事前にビルドしたファームウェア
+採用版である XIAO nRF52840 用のビルド済みファームウェアは [`prebuilt/`](./prebuilt/)
+以下に配置しています。キーマップや Bluetooth 設定のカスタマイズが不要な場合は、ビルド環境を構築せずにそのまま書き込んで利用できます。
 
-`prebuilt/` 以下に事前にビルドしたファームウェア（`mozc.bin`）を収めていますので、変更が不要の場合はこれをそのまま用いることができます。
+-   [`prebuilt/nrf52840.uf2`](./prebuilt/nrf52840.uf2) :
+    ブートローダーモード（ボード側面のリセットボタンを素早く 2 回押し）でマウントされる `XIAO-BOOT`
+    ドライブにドラッグ＆ドロップして書き込める UF2 イメージ
+-   [`prebuilt/nrf52840.hex`](./prebuilt/nrf52840.hex) : Intel HEX
+    形式のファームウェアバイナリ
 
-基板上の `SW4`（BOOT スイッチ）を押しながら USB
-ケーブルを接続してブートローダーモードに入り、[ch559flasher](https://github.com/toyoshim/ch559flasher)
-を用いて書き込みます。
+書き込み手順やペアリング方法の詳細は [`nrf52840/README_ja.md`](./nrf52840/README_ja.md) を参照してください。
 
-```sh
-ch559flasher -w prebuilt/mozc.bin
-ch559flasher -b
-```
+## ファームウェア一覧
 
-書き込みがうまくいかない場合（デバイスが認識されない、USB ドライバの設定が必要な場合など）やツールの導入が難しい場合は、WCH
-公式の開発ツール（[WCHISPTool](http://www.wch.cn/downloads/WCHISPTool_Setup_exe.html)）を使用して書き込んでください。
+それぞれの開発環境・ビルド方法・カスタマイズ手順などの詳細は、各ディレクトリ以下の `README_ja.md` を参照してください。
 
-## 独自のファームウェア開発の手引き
-
-### ビルド環境の準備
-
-ファームウェアのコンパイルには [SDCC](https://sdcc.sourceforge.net/) を、書き込みには
-[ch559flasher](https://github.com/toyoshim/ch559flasher) を使用します。
-
--   **Debian / Ubuntu**:
-
-    ```sh
-    sudo apt install sdcc binutils
-    ```
--   **Windows**:
-
-    ```powershell
-    winget install sdcc
-    ```
-
-ch559flasher の手動インストール（要 Rust / Cargo）：
-
-```sh
-cargo install --git https://github.com/toyoshim/ch559flasher.git
-```
-
-※ 未インストールの場合は `make program` 実行時にも自動取得を試みます。
-
-### ビルドと書き込み
-
-`make` を実行すると、必要なライブラリ（`chlib`）が自動的にクローンされ、ビルドが行われます。`ch559flasher` が未インストールの場合は
-`make program` 実行時に自動取得を試みます。
-
-```sh
-# ビルド
-make
-
-# 書き込み（SW4 を押しながら USB を接続した状態で実行）
-make program
-
-# 書き込みと実行
-make run
-```
-
-### 標準出力について
-
-CH559L の UART0（TXD: P0.3）から、速度 115200bps でデバッグ用の標準出力が出力されています。基板上の `TXD`
-ランドにシリアル変換器を接続することでログを確認できます。
-
-### キーマップの変更について
-
-キーマップを変更したい場合は、`keymap.h` 内の `keymap` 配列を編集してください。各キーには HID Usage ID と Shift
-フラグが割り当てられています。
+-   [**`nrf52840/`**（採用版）](./nrf52840/README_ja.md)
+    -   **Seeed Studio XIAO nRF52840（XIAO BLE）** 向けの BLE HID
+        キーボードファームウェア（PlatformIO / Adafruit Bluefruit）。超低消費電力アーキテクチャにより CR1220
+        などの小型コイン電池で安定稼働する最終採用版です。詳しくは
+        [`nrf52840/README_ja.md`](./nrf52840/README_ja.md) を参照してください。
+-   [**`esp32c3/`**（試作・不採用）](./esp32c3/README_ja.md)
+    -   **Seeed Studio XIAO ESP32C3** 向けの BLE HID キーボードファームウェア（PlatformIO /
+        ESP-IDF）。消費電力の課題により採用を見送りました。詳しくは
+        [`esp32c3/README_ja.md`](./esp32c3/README_ja.md) を参照してください。
+-   [**`ch559/`**（試作・不採用）](./ch559/README_ja.md)
+    -   **WCH CH559** の USB ホスト機能と USB Bluetooth ドングルを組み合わせた初期試作版の BLE HID
+        キーボードファームウェア（SDCC）。サイズ面の制約により採用を見送りました。詳しくは
+        [`ch559/README_ja.md`](./ch559/README_ja.md) を参照してください。

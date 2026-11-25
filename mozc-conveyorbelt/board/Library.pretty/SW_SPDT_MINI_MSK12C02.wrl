@@ -1,0 +1,163 @@
+#VRML V2.0 utf8
+# SHOU HAN MINI MSK12C02 (C2681570) Ultra-Miniature SMD Slide Switch
+Group {
+  children [
+    # Metal Body: 5.0 x 2.75 x 1.4 mm, centered at (0, 0), base at Z=0
+    Transform {
+      translation 0 0 0.7
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.5 0.52 0.55
+              specularColor 0.7 0.72 0.75
+              shininess 0.6
+            }
+          }
+          geometry Box {
+            size 5.0 2.75 1.4
+          }
+        }
+      ]
+    }
+    # Black Actuator / Knob: 1.5 x 1.5 x 1.2 mm
+    Transform {
+      translation 0 -2.0 0.7
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.1 0.1 0.12
+              specularColor 0.25 0.25 0.25
+              shininess 0.3
+            }
+          }
+          geometry Box {
+            size 1.5 1.25 1.2
+          }
+        }
+      ]
+    }
+    # Signal Pins (Brass/Gold plated): 3 pins
+    Transform {
+      translation -1.0 1.45 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.75 0.65 0.25
+              specularColor 0.9 0.85 0.5
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.6 1.3 0.1
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 0 1.45 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.75 0.65 0.25
+              specularColor 0.9 0.85 0.5
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.6 1.3 0.1
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 1.0 1.45 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.75 0.65 0.25
+              specularColor 0.9 0.85 0.5
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.6 1.3 0.1
+          }
+        }
+      ]
+    }
+    # Shell Solder Tabs (4 tabs)
+    Transform {
+      translation -2.6 0.7 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.7 0.7 0.72
+              specularColor 0.85 0.85 0.9
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.8 0.7 0.1
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 2.6 0.7 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.7 0.7 0.72
+              specularColor 0.85 0.85 0.9
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.8 0.7 0.1
+          }
+        }
+      ]
+    }
+    Transform {
+      translation -2.6 -1.0 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.7 0.7 0.72
+              specularColor 0.85 0.85 0.9
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.8 0.7 0.1
+          }
+        }
+      ]
+    }
+    Transform {
+      translation 2.6 -1.0 0.05
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.7 0.7 0.72
+              specularColor 0.85 0.85 0.9
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 0.8 0.7 0.1
+          }
+        }
+      ]
+    }
+  ]
+}

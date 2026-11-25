@@ -1,0 +1,5 @@
+[project]
+name = "power"
+board = "power.kicad_pcb"
+sources = ["src/*.v"]
+libraries = ["lib/*.v"]

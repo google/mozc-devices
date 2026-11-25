@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library") (type "KiCad") (uri "../Library.pretty") (options "") (descr ""))
+	(lib (name "Capacitor_SMD") (type "KiCad") (uri "/Library/Application Support/kicad/modules/Capacitor_SMD.pretty") (options "") (descr ""))
+	(lib (name "Connector_PinHeader_2.54mm") (type "KiCad") (uri "/Library/Application Support/kicad/modules/Connector_PinHeader_2.54mm.pretty") (options "") (descr ""))
+)

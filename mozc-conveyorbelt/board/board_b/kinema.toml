@@ -1,0 +1,5 @@
+[project]
+name = "board_b"
+board = "board_b.kicad_pcb"
+sources = ["src/*.v"]
+libraries = ["lib/*.v"]

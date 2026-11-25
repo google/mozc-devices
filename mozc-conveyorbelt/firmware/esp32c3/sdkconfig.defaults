@@ -1,0 +1,29 @@
+# Enable Bluetooth with NimBLE stack
+CONFIG_BT_ENABLED=y
+CONFIG_BT_BLE_ENABLED=y
+CONFIG_BT_BLUEDROID_ENABLED=n
+CONFIG_BT_NIMBLE_ENABLED=y
+
+# Power Management (Automatic Light Sleep)
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+
+# Lower CPU frequency to 80MHz (lowest possible with BLE enabled)
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_80=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=80
+CONFIG_ESP32C3_DEFAULT_CPU_FREQ_80=y
+CONFIG_ESP32C3_DEFAULT_CPU_FREQ_MHZ=80
+
+# Lower SPI flash frequency to 40MHz to reduce read spike current
+CONFIG_ESPTOOLPY_FLASHFREQ_40M=y
+CONFIG_ESPTOOLPY_FLASHFREQ="40m"
+
+# Disable Brownout Detector to prevent reset loops on transient voltage dips
+CONFIG_ESP_BROWNOUT_DET=n
+
+# PHY power saving configurations
+CONFIG_ESP_PHY_REDUCE_TX_POWER=y
+CONFIG_ESP_PHY_MAC_BB_PD=y
+
+# USB Serial/JTAG for logging via Type-C direct connection
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y

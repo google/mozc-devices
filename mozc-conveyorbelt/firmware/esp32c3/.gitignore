@@ -1,0 +1,4 @@
+.pio
+.vscode/
+sdkconfig.*
+!sdkconfig.defaults

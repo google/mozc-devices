@@ -1,0 +1,96 @@
+#VRML V2.0 utf8
+# SS-12D00 Vertical Slide Switch 3D Model
+Group {
+  children [
+    # Metal Body: 8.5 x 3.5 x 3.6 mm, centered at (0, 0), base at Z=0
+    Transform {
+      translation 0 0 1.8
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.75 0.75 0.78
+              specularColor 0.9 0.9 0.95
+              shininess 0.7
+            }
+          }
+          geometry Box {
+            size 8.5 3.5 3.6
+          }
+        }
+      ]
+    }
+    # Black Actuator / Knob: 1.5 x 1.5 x 5.0 mm, centered at (0, 0), base at Z=3.6
+    Transform {
+      translation 0 0 6.1
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.15 0.15 0.15
+              specularColor 0.3 0.3 0.3
+              shininess 0.2
+            }
+          }
+          geometry Box {
+            size 1.5 1.5 5.0
+          }
+        }
+      ]
+    }
+    # Pin 1: (-2.5, 0), 0.5 x 0.3 x 4.0 mm, from Z=0 down to Z=-4.0
+    Transform {
+      translation -2.5 0 -2.0
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.8 0.75 0.5
+              specularColor 0.9 0.85 0.6
+              shininess 0.6
+            }
+          }
+          geometry Box {
+            size 0.5 0.3 4.0
+          }
+        }
+      ]
+    }
+    # Pin 2: (0, 0)
+    Transform {
+      translation 0 0 -2.0
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.8 0.75 0.5
+              specularColor 0.9 0.85 0.6
+              shininess 0.6
+            }
+          }
+          geometry Box {
+            size 0.5 0.3 4.0
+          }
+        }
+      ]
+    }
+    # Pin 3: (2.5, 0)
+    Transform {
+      translation 2.5 0 -2.0
+      children [
+        Shape {
+          appearance Appearance {
+            material Material {
+              diffuseColor 0.8 0.75 0.5
+              specularColor 0.9 0.85 0.6
+              shininess 0.6
+            }
+          }
+          geometry Box {
+            size 0.5 0.3 4.0
+          }
+        }
+      ]
+    }
+  ]
+}

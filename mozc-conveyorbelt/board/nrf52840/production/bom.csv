@@ -1,0 +1,5 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,10uF,
+J1,PinHeader_1x03_P2.54mm_Vertical,1,Conn_01x03,
+J2,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02,
+U1,Seeed_XIAO_BLE_NoEdgeHole,1,Seeed XIAO BLE nRF52840,

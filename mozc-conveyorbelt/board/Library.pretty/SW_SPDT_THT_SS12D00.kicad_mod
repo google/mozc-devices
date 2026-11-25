@@ -1,0 +1,164 @@
+(footprint "SW_SPDT_THT_SS12D00"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Miniature SPDT Vertical Through-Hole Slide Switch, 8.5x3.5mm body, 3-pin 2.5mm pitch, top-actuated knob (SS-12D00 / SS-12D00-G5)")
+	(tags "SS12D00 SS-12D00-G5 SPDT switch vertical THT 2.5mm")
+	(property "Reference" "REF**"
+		(at 0 -2.8 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a1b2c3d4-0001-4000-8000-000000000001")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "SW_SPDT_THT_SS12D00"
+		(at 0 2.8 0)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0002-4000-8000-000000000002")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "mpn" "SS-12D00"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1b2c3d4-0000-4000-8000-000000000099")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.25 -1.75)
+		(end 4.25 -1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0003-4000-8000-000000000003")
+	)
+	(fp_line
+		(start 4.25 -1.75)
+		(end 4.25 1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0004-4000-8000-000000000004")
+	)
+	(fp_line
+		(start 4.25 1.75)
+		(end -4.25 1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0005-4000-8000-000000000005")
+	)
+	(fp_line
+		(start -4.25 1.75)
+		(end -4.25 -1.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0006-4000-8000-000000000006")
+	)
+	(fp_rect
+		(start -1.85 -0.75)
+		(end 1.85 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0011-4000-8000-000000000011")
+	)
+	(fp_rect
+		(start -1.75 -0.75)
+		(end -0.25 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1b2c3d4-0012-4000-8000-000000000012")
+	)
+	(fp_rect
+		(start -4.37 -1.87)
+		(end 4.37 1.87)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a1b2c3d4-0013-4000-8000-000000000013")
+	)
+	(fp_rect
+		(start -4.5 -2.0)
+		(end 4.5 2.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a1b2c3d4-0007-4000-8000-000000000007")
+	)
+	(pad "1" thru_hole rect
+		(at -2.5 0)
+		(size 1.5 1.5)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a1b2c3d4-0008-4000-8000-000000000008")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a1b2c3d4-0009-4000-8000-000000000009")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 0)
+		(size 1.5 1.5)
+		(drill 0.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a1b2c3d4-0010-4000-8000-000000000010")
+	)
+	(model "${KIPRJMOD}/../Library.pretty/SW_SPDT_THT_SS12D00.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)

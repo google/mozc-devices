@@ -1,0 +1,159 @@
+#VRML V2.0 utf8
+# Generated for SHOU HAN MSS12C02LS-BB2.0 Top-Actuated SMD Slide Switch
+Group {
+  children [
+  Transform {
+    translation 0.0000 0.0000 0.7000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.750 0.770 0.800
+            specularColor 0.800 0.800 0.800
+            shininess 0.50
+          }
+        }
+        geometry Box {
+          size 6.6500 2.7500 1.4000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation -0.7500 0.0000 2.3000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.250 0.250 0.250
+            specularColor 0.400 0.400 0.400
+            shininess 0.20
+          }
+        }
+        geometry Box {
+          size 1.6300 0.6800 1.8000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation -1.5000 1.5000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.850 0.850 0.700
+            specularColor 0.700 0.700 0.500
+            shininess 0.40
+          }
+        }
+        geometry Box {
+          size 0.4000 0.9000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation 0.0000 1.5000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.850 0.850 0.700
+            specularColor 0.700 0.700 0.500
+            shininess 0.40
+          }
+        }
+        geometry Box {
+          size 0.4000 0.9000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation 1.5000 1.5000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.850 0.850 0.700
+            specularColor 0.700 0.700 0.500
+            shininess 0.40
+          }
+        }
+        geometry Box {
+          size 0.4000 0.9000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation -3.5000 -1.3000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.750 0.770 0.800
+            specularColor 0.800 0.800 0.800
+            shininess 0.50
+          }
+        }
+        geometry Box {
+          size 0.7000 0.6000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation -3.5000 1.3000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.750 0.770 0.800
+            specularColor 0.800 0.800 0.800
+            shininess 0.50
+          }
+        }
+        geometry Box {
+          size 0.7000 0.6000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation 3.5000 -1.3000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.750 0.770 0.800
+            specularColor 0.800 0.800 0.800
+            shininess 0.50
+          }
+        }
+        geometry Box {
+          size 0.7000 0.6000 0.2000
+        }
+      }
+    ]
+  }
+  Transform {
+    translation 3.5000 1.3000 0.1000
+    children [
+      Shape {
+        appearance Appearance {
+          material Material {
+            diffuseColor 0.750 0.770 0.800
+            specularColor 0.800 0.800 0.800
+            shininess 0.50
+          }
+        }
+        geometry Box {
+          size 0.7000 0.6000 0.2000
+        }
+      }
+    ]
+  }
+  ]
+}

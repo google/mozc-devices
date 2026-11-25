@@ -11,7 +11,7 @@ The Gboard Conveyor Belt Version is not an official Google product.
 
 The directory structure is as follows:
 
-- board/ : KiCad schematics and PCB layouts.
+- board/ : kinema schematics and KiCad PCB layouts.
 - firmware/ : Firmware source code and projects.
 - stls/ : 3D printable STL files for the case and mechanisms.
 
